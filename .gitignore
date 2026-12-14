@@ -1,10 +1,11 @@
-@'
+
 # Python
 __pycache__/
 *.py[cod]
 venv/
 .venv/
-*.sqlite3
+backend/venv/
+backend/__pycache__/
 
 # Environment
 .env
@@ -12,12 +13,15 @@ venv/
 !.env.example
 
 # Django
+*.sqlite3
 staticfiles/
 media/
 
 # Node
 node_modules/
 dist/
+frontend/node_modules/
+frontend/dist/
 
 # IDE
 .vscode/
@@ -26,19 +30,3 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
-'@ | Set-Content -Encoding UTF8 .gitignore
-# Python / Backend
-backend/venv/
-backend/__pycache__/
-*.pyc
-.env
-.env.*
-!.env.example
-
-# Node / Frontend
-frontend/node_modules/
-frontend/dist/
-
-# OS & IDE
-.DS_Store
-.vscode/
