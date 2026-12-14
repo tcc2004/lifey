@@ -1,0 +1,44 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.sqlite3
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Django
+staticfiles/
+media/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Encoding UTF8 .gitignore
+# Python / Backend
+backend/venv/
+backend/__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS & IDE
+.DS_Store
+.vscode/

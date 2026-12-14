@@ -1,0 +1,258 @@
+
+.cw-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.cw-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.cw-header h1 {
+  margin: 12px 0 6px;
+}
+
+.cw-header p,
+.cw-card p {
+  color: #64748b;
+}
+
+.cw-back {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.cw-role {
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.cw-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.cw-management-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+  padding: 6px;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.cw-management-tabs button {
+  flex: 0 0 auto;
+  min-height: 38px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #64748b;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cw-management-tabs button.active {
+  background: #fff;
+  color: #4f46e5;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.12);
+}
+
+.cw-attendance-link {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 20px;
+  background: #4f46e5;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cw-card,
+.cw-form,
+.cw-meta {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.cw-card {
+  text-align: left;
+}
+
+.cw-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 32px;
+  font-weight: 700;
+  overflow: hidden;
+}
+
+.cw-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cw-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cw-form input,
+.cw-form textarea,
+.cw-form select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+}
+
+.cw-form button {
+  align-self: flex-start;
+  margin-top: 10px;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.cw-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cw-error {
+  color: #dc2626;
+}
+
+.cw-success {
+  color: #15803d;
+}
+
+.cw-meta {
+  color: #64748b;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.cw-container {
+  max-width: 1180px;
+  padding: 28px 32px 64px;
+  color: #20263a;
+}
+
+.cw-header {
+  min-height: 92px;
+  align-items: center;
+  border-bottom: 1px solid #edf0f5;
+  padding-bottom: 20px;
+  margin-bottom: 18px;
+}
+
+.cw-header h1 {
+  font-size: 28px;
+  letter-spacing: -.7px;
+}
+
+.cw-back {
+  color: #7157d9;
+  font-weight: 800;
+}
+
+.cw-role {
+  background: #eeeaff;
+  color: #6048c5;
+}
+
+.cw-attendance-link {
+  height: 42px;
+  border-radius: 11px;
+  background: #7157d9;
+  box-shadow: 0 8px 18px rgba(113,87,217,.16);
+}
+
+.cw-management-tabs {
+  position: sticky;
+  z-index: 20;
+  top: 76px;
+  border-radius: 14px;
+  background: #f1f3f8;
+  border-color: #e8ebf2;
+  padding: 5px;
+}
+
+.cw-management-tabs button.active {
+  color: #6048c5;
+  border-radius: 10px;
+}
+
+.cw-card,
+.cw-form,
+.cw-meta {
+  border-radius: 16px;
+  border-color: #e8ebf2;
+  box-shadow: 0 8px 28px rgba(53,61,84,.05);
+}
+
+.cw-form input,
+.cw-form textarea,
+.cw-form select {
+  min-height: 44px;
+  border-radius: 10px;
+  border-color: #dde2ec;
+}
+
+.cw-form button {
+  min-height: 44px;
+  border-radius: 10px;
+  background: #7157d9;
+  font-weight: 800;
+}
+
+@media (max-width: 900px) {
+  .cw-container {
+    padding: 20px 16px 64px;
+  }
+
+  .cw-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cw-header-actions {
+    justify-content: flex-start;
+  }
+}
